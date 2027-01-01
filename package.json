@@ -1,0 +1,9 @@
+{
+  "name": "rivals-3d",
+  "version": "2.0.0",
+  "description": "RIVALS 3D - Three.js FPS with Express + ws multiplayer",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "ws": "^8.18.0" }
+}
